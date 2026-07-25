@@ -1,0 +1,20 @@
+CREATE DATABASE IF NOT EXISTS script
+CHARACTER SET utf8mb4
+COLLATE utf8mb4_unicode_ci;
+
+USE script;
+
+CREATE TABLE IF NOT EXISTS user_locations (
+  id INT AUTO_INCREMENT PRIMARY KEY,
+  name VARCHAR(100) NOT NULL,
+  email VARCHAR(150) NOT NULL,
+  latitude DOUBLE NOT NULL,
+  longitude DOUBLE NOT NULL,
+  accuracy DOUBLE NULL,
+  created_at DATETIME NOT NULL
+)
+ENGINE=InnoDB
+DEFAULT CHARSET=utf8mb4
+COLLATE=utf8mb4_unicode_ci;
+
+SELECT * FROM user_locations;

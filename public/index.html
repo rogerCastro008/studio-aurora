@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Studio Aurora</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <nav class="nav-bar">
+        <div class="brand">Studio Aurora</div>
+        <a href="/home" class="nav-link">Ver galeria</a>
+      </nav>
+
+      <section class="hero-content">
+        <div>
+          <p class="eyebrow">Fotografia artística</p>
+          <h1>Capture momentos com luz, cor e emoção.</h1>
+          <p class="hero-text">
+            A galeria fica bloqueada até você criar uma conta ou entrar com o
+            seu e-mail. Depois disso, você acessa o espaço completo do Studio Aurora.
+          </p>
+          <div class="auth-grid">
+            <form id="account-form" class="card-form">
+              <h3>Criar conta</h3>
+              <input type="text" id="name" placeholder="Seu nome" required />
+              <input type="email" id="email" placeholder="Seu e-mail" required />
+              <button type="submit">Criar conta</button>
+            </form>
+
+            <form id="login-form" class="card-form secondary">
+              <h3>Fazer login</h3>
+              <input type="email" id="login-email" placeholder="Seu e-mail" required />
+              <button type="submit">Entrar</button>
+            </form>
+          </div>
+          <p id="status-message" class="status">Aguarde enquanto buscamos sua localização.</p>
+          <p id="login-status" class="status"></p>
+        </div>
+
+        <div class="hero-card">
+          <h3>Por que escolher o Studio Aurora?</h3>
+          <ul>
+            <li>Estúdio com estética elegante</li>
+            <li>Encontros fotográficos exclusivos</li>
+            <li>Localização salva com segurança</li>
+          </ul>
+        </div>
+      </section>
+    </header>
+
+    <script src="/app.js"></script>
+  </body>
+</html>

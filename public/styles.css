@@ -1,0 +1,160 @@
+:root {
+  color-scheme: dark;
+  --bg: #0f172a;
+  --panel: #111827;
+  --accent: #f59e0b;
+  --accent-2: #fb923c;
+  --text: #f8fafc;
+  --muted: #cbd5e1;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: linear-gradient(135deg, var(--bg), #1f2937);
+  color: var(--text);
+}
+
+.hero, .home-header, .home-layout {
+  padding: 24px 8%;
+}
+
+.nav-bar, .home-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.brand {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: var(--accent);
+}
+
+.nav-link {
+  color: var(--text);
+  text-decoration: none;
+  padding: 10px 16px;
+  border: 1px solid rgba(255,255,255,0.2);
+  border-radius: 999px;
+}
+
+.hero-content {
+  display: grid;
+  grid-template-columns: 1.3fr 0.7fr;
+  gap: 24px;
+  align-items: center;
+  min-height: 80vh;
+}
+
+.eyebrow {
+  text-transform: uppercase;
+  letter-spacing: 0.3em;
+  color: var(--accent);
+  font-size: 0.8rem;
+}
+
+h1 {
+  font-size: clamp(2rem, 4vw, 3rem);
+}
+
+.hero-text {
+  color: var(--muted);
+  max-width: 600px;
+  line-height: 1.6;
+}
+
+.card-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  max-width: 420px;
+  margin-top: 20px;
+}
+
+.card-form.secondary {
+  margin-top: 0;
+  background: rgba(255,255,255,0.06);
+  padding: 16px;
+  border-radius: 16px;
+}
+
+.auth-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  max-width: 900px;
+  margin-top: 20px;
+}
+
+.header-actions {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+input, button {
+  border-radius: 12px;
+  padding: 12px 14px;
+  border: none;
+  font-size: 1rem;
+}
+
+button {
+  background: linear-gradient(135deg, var(--accent), var(--accent-2));
+  color: white;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.status {
+  color: var(--muted);
+  margin-top: 12px;
+}
+
+.hero-card, .profile-card, .photo-card {
+  background: rgba(255,255,255,0.08);
+  border: 1px solid rgba(255,255,255,0.12);
+  border-radius: 20px;
+  padding: 20px;
+  box-shadow: 0 12px 30px rgba(0,0,0,0.2);
+}
+
+.home-layout {
+  display: grid;
+  grid-template-columns: 0.8fr 1.2fr;
+  gap: 24px;
+}
+
+.location-box {
+  margin-top: 18px;
+  background: rgba(245,158,11,0.15);
+  padding: 14px;
+  border-radius: 14px;
+}
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.photo-card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+@media (max-width: 900px) {
+  .hero-content,
+  .home-layout,
+  .gallery-grid,
+  .auth-grid {
+    grid-template-columns: 1fr;
+  }
+}

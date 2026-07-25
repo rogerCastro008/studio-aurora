@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Home | Studio Aurora</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <header class="home-header">
+      <div>
+        <p class="eyebrow">Bem-vindo(a)</p>
+        <h1>Seu espaço Studio Aurora</h1>
+      </div>
+      <div class="header-actions">
+        <a href="/" class="nav-link">Voltar ao início</a>
+        <button id="logout-btn" class="nav-link" type="button">Sair</button>
+      </div>
+    </header>
+
+    <main class="home-layout">
+      <section class="profile-card">
+        <h2 id="user-name">Nome do usuário</h2>
+        <p id="user-email">email@exemplo.com</p>
+        <div id="location-info" class="location-box">
+          <p>Buscando sua localização...</p>
+        </div>
+      </section>
+
+      <section class="gallery-section">
+        <h2>Galeria de inspirações</h2>
+        <div class="gallery-grid">
+          <article class="photo-card">
+            <img src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=900&q=80" alt="Sessão de fotos ao ar livre" />
+            <h3>Golden Hour</h3>
+          </article>
+          <article class="photo-card">
+            <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=900&q=80" alt="Retrato em estúdio" />
+            <h3>Estúdio Glow</h3>
+          </article>
+          <article class="photo-card">
+            <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=900&q=80" alt="Moda e estilo" />
+            <h3>Moda Aurora</h3>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <script src="/app.js"></script>
+  </body>
+</html>
